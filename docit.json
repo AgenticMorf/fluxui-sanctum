@@ -1,0 +1,13 @@
+{
+  "order": ["index", "installation", "configuration", "usage", "github-pages"],
+  "labels": {
+    "index": "Guide",
+    "installation": "Installation",
+    "configuration": "Configuration",
+    "usage": "Usage",
+    "github-pages": "GitHub Pages"
+  },
+  "siteName": "Flux UI Sanctum",
+  "githubUrl": "https://github.com/AgenticMorf/fluxui-sanctum",
+  "editBaseUrl": "https://github.com/AgenticMorf/fluxui-sanctum/edit/main"
+}

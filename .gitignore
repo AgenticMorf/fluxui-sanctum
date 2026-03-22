@@ -1,0 +1,7 @@
+/vendor
+/docs/dist
+composer.lock
+.phpunit.result.cache
+.php-cs-fixer.cache
+.idea
+.DS_Store
